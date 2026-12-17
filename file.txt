@@ -1,1 +1,2 @@
 haloha ini modul dua purwadhika saya
+origin(ini dibuat dari repo ardo) dan upstream(ini dibuat dari repo github mas def)
