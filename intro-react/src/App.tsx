@@ -12,6 +12,8 @@ function HomePage() {
         Login
       </Link>
       <Link to='/register'>Register</Link>
+      <h1>Hello</h1>
+      <h2>Hello</h2>
       <Button text='Submit' backgroundColor='red' />
     </>
   );
